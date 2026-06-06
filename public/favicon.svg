@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" fill="none">
+  <rect width="160" height="160" rx="32" fill="#0a2e68" />
+  <image
+    href="/images/icono.png"
+    x="0"
+    y="0"
+    width="160"
+    height="218.25"
+    preserveAspectRatio="xMidYMin meet"
+  />
+</svg>
